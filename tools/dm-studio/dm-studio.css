@@ -1,0 +1,5 @@
+:host {
+  display: block;
+  max-width: var(--grid-container-width);
+  margin: 72px auto;
+}
